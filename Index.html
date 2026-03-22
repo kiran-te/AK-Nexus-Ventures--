@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AK Nexus Footer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 text-white">
+
+<footer class="border-t border-white/5 bg-zinc-950 py-12 mt-auto">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+    
+    <div>
+      <h3 class="text-2xl font-serif tracking-widest uppercase mb-4">
+        AK NEXUS<span class="text-amber-500">.</span>
+      </h3>
+      <p class="text-zinc-500 text-sm leading-relaxed max-w-xs mb-4">
+        A Trusted Dealer, Contractor & Reliable Supplier. We provide high-quality materials and efficient transportation solutions.
+      </p>
+      <p class="text-amber-500 font-serif italic text-lg">
+        Thank you for visiting!
+      </p>
+    </div>
+    
+    <div>
+      <h4 class="text-xs font-semibold uppercase tracking-widest text-zinc-400 mb-6">Navigation</h4>
+      <ul class="space-y-3 text-sm text-zinc-500">
+        <li><a href="/" class="hover:text-amber-500 transition-colors">Home</a></li>
+        <li><a href="mailto:ak.nexus.ventures.4711@gmail.com" class="hover:text-amber-500 transition-colors">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-xs font-semibold uppercase tracking-widest text-zinc-400 mb-6">Contact</h4>
+      <ul class="space-y-3 text-sm text-zinc-500">
+        <li>
+          <a href="mailto:ak.nexus.ventures.4711@gmail.com" class="hover:text-amber-500 transition-colors">
+            ak.nexus.ventures.4711@gmail.com
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between text-xs text-zinc-600">
+    <p id="year"></p>
+    <div class="flex gap-4 mt-4 md:mt-0">
+      <a href="#" class="hover:text-zinc-300">Privacy Policy</a>
+      <a href="#" class="hover:text-zinc-300">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").innerHTML =
+    "&copy; " + new Date().getFullYear() + " AK Nexus Ventures. All rights reserved.";
+</script>
+
+</body>
+</html>
